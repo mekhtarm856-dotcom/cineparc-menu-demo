@@ -1,0 +1,1724 @@
+{
+  "source": "Cineparc-Menu.pdf",
+  "currency": "MRU",
+  "brand": {
+    "id": "cineparc",
+    "name": "Cineparc",
+    "mascot": "img/mark.webp",
+    "wordmark": "img/wordmark.webp",
+    "heroStyle": "frame",
+    "hero": "filet-boeuf-poivre-vert",
+    "photoStyle": "frame",
+    "illustrative": true,
+    "credits": "credits.html",
+    "colors": {
+      "sun": "#8e0f17",
+      "sunLight": "#c4202b",
+      "night": "#080606",
+      "ink": "#0b0808",
+      "cream": "#ffffff",
+      "accent": "#d3202e"
+    },
+    "kit": {
+      "bg": "#080606",
+      "ink": "#ffffff",
+      "band": "#8e0f17",
+      "bandText": "#ffffff",
+      "tint": false,
+      "single": true
+    }
+  },
+  "strings": {
+    "ar": {
+      "kicker": "رباط البحر",
+      "bye": "نتمنى لكم وقتًا ممتعًا في سينيبارك",
+      "illus": "صورة توضيحية",
+      "preview": "نسخة تجريبية غير رسمية. الأسماء والأسعار والمكونات من قائمة المطعم. الصور توضيحية من مصادر مرخصة، وليست لأطباق المطعم."
+    },
+    "fr": {
+      "kicker": "Ribat Al Bahr",
+      "bye": "Très bon moment chez Cineparc",
+      "illus": "Photo d’illustration",
+      "preview": "Version de démonstration non officielle. Noms, prix et ingrédients tirés du menu. Photos d’illustration sous licence libre, ce ne sont pas les plats du restaurant."
+    },
+    "en": {
+      "kicker": "Ribat Al Bahr",
+      "bye": "Enjoy your time at Cineparc",
+      "illus": "Illustrative photo",
+      "preview": "Unofficial demo version. Names, prices and ingredients come from the menu. Photos are licensed illustrations, not the restaurant’s own dishes."
+    }
+  },
+  "categories": [
+    {
+      "id": "entrees",
+      "name": {
+        "ar": "المقبلات",
+        "fr": "Entrées",
+        "en": "Starters"
+      },
+      "theme": "night",
+      "cold": true
+    },
+    {
+      "id": "plats",
+      "name": {
+        "ar": "الأطباق الرئيسية",
+        "fr": "Plats",
+        "en": "Main courses"
+      },
+      "theme": "sun",
+      "cold": false,
+      "note": {
+        "ar": "المرافقات: بطاطس مقلية • بطاطس مهروسة • خضار سوتيه",
+        "fr": "Accompagnements : frites • purée de pomme de terre • légumes sautés",
+        "en": "Sides: fries • mashed potatoes • sautéed vegetables"
+      }
+    },
+    {
+      "id": "burgers",
+      "name": {
+        "ar": "البرغر",
+        "fr": "Burgers",
+        "en": "Burgers"
+      },
+      "theme": "night",
+      "cold": false
+    },
+    {
+      "id": "snack",
+      "name": {
+        "ar": "السناك",
+        "fr": "Snack",
+        "en": "Snacks"
+      },
+      "theme": "sun",
+      "cold": false
+    },
+    {
+      "id": "pizza",
+      "name": {
+        "ar": "البيتزا",
+        "fr": "Pizza",
+        "en": "Pizza"
+      },
+      "theme": "night",
+      "cold": false
+    },
+    {
+      "id": "desserts",
+      "name": {
+        "ar": "الحلويات",
+        "fr": "Desserts",
+        "en": "Desserts"
+      },
+      "theme": "sun",
+      "cold": false
+    },
+    {
+      "id": "cafes",
+      "name": {
+        "ar": "القهوة",
+        "fr": "Cafés",
+        "en": "Coffee"
+      },
+      "theme": "night",
+      "cold": false
+    },
+    {
+      "id": "frappuccinos",
+      "name": {
+        "ar": "فرابتشينو",
+        "fr": "Frappuccinos",
+        "en": "Frappuccinos"
+      },
+      "theme": "sun",
+      "cold": true
+    },
+    {
+      "id": "thes",
+      "name": {
+        "ar": "الشاي والأعشاب",
+        "fr": "Thés",
+        "en": "Teas & infusions"
+      },
+      "theme": "night",
+      "cold": false
+    },
+    {
+      "id": "milkshakes",
+      "name": {
+        "ar": "ميلك شيك",
+        "fr": "Milkshakes",
+        "en": "Milkshakes"
+      },
+      "theme": "sun",
+      "cold": true
+    },
+    {
+      "id": "cocktails",
+      "name": {
+        "ar": "الكوكتيلات",
+        "fr": "Cocktails",
+        "en": "Mocktails"
+      },
+      "theme": "night",
+      "cold": true
+    },
+    {
+      "id": "drinks",
+      "name": {
+        "ar": "المياه",
+        "fr": "Drinks",
+        "en": "Water"
+      },
+      "theme": "sun",
+      "cold": true
+    },
+    {
+      "id": "shisha",
+      "name": {
+        "ar": "الشيشة",
+        "fr": "Shisha",
+        "en": "Shisha"
+      },
+      "theme": "night",
+      "cold": false
+    }
+  ],
+  "items": [
+    {
+      "id": "salade-toscane",
+      "cat": "entrees",
+      "price": 380,
+      "name": {
+        "ar": "سلطة توسكانا",
+        "fr": "Salade Toscane",
+        "en": "Tuscan Salad"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Laitue, blanc de poulet, orange, tomate cerise, oignons rouges, persil, olives, basilic, vinaigrette balsamique",
+        "ar": "خس، صدر دجاج، برتقال، طماطم كرزية، بصل أحمر، بقدونس، زيتون، ريحان، صلصة بلسمية",
+        "en": "Lettuce, chicken breast, orange, cherry tomato, red onion, parsley, olives, basil, balsamic vinaigrette"
+      }
+    },
+    {
+      "id": "salade-fruits-de-mer",
+      "cat": "entrees",
+      "price": 500,
+      "name": {
+        "ar": "سلطة فواكه البحر",
+        "fr": "Salade de Fruits de Mer",
+        "en": "Seafood Salad"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Laitue, crevettes, calamars, tomate cerise, persil, vinaigrette",
+        "ar": "خس، روبيان، حبار، طماطم كرزية، بقدونس، صلصة خل",
+        "en": "Lettuce, prawns, squid, cherry tomato, parsley, vinaigrette"
+      }
+    },
+    {
+      "id": "friture-crevettes-calamars",
+      "cat": "entrees",
+      "price": 550,
+      "name": {
+        "ar": "مقلي الروبيان والحبار",
+        "fr": "Friture de Crevettes et Calamars",
+        "en": "Fried Prawns & Calamari"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Crevettes et calamars panés, aïoli",
+        "ar": "روبيان وحبار مقليان بالبقسماط، صلصة أيولي",
+        "en": "Breaded prawns and squid, aioli"
+      }
+    },
+    {
+      "id": "salade-cesar",
+      "cat": "entrees",
+      "price": 380,
+      "name": {
+        "ar": "سلطة سيزر",
+        "fr": "Salade César",
+        "en": "Caesar Salad"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Laitue, émincé de poulet, parmesan, œuf, croûtons, sauce césar",
+        "ar": "خس، شرائح دجاج، بارميزان، بيض، خبز محمص، صلصة سيزر",
+        "en": "Lettuce, sliced chicken, parmesan, egg, croutons, Caesar dressing"
+      }
+    },
+    {
+      "id": "salade-grecque",
+      "cat": "entrees",
+      "price": 290,
+      "name": {
+        "ar": "سلطة يونانية",
+        "fr": "Salade Grecque",
+        "en": "Greek Salad"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Laitue, tomates, poivrons, concombre, oignons, feta, olives, origan, vinaigrette",
+        "ar": "خس، طماطم، فلفل، خيار، بصل، جبنة فيتا، زيتون، أوريغانو، صلصة خل",
+        "en": "Lettuce, tomato, peppers, cucumber, onion, feta, olives, oregano, vinaigrette"
+      }
+    },
+    {
+      "id": "salade-saumon",
+      "cat": "entrees",
+      "price": 550,
+      "name": {
+        "ar": "سلطة السلمون",
+        "fr": "Salade Saumon",
+        "en": "Salmon Salad"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Laitue, saumon, carotte râpée, tomate cerise, parmesan, vinaigrette",
+        "ar": "خس، سلمون، جزر مبشور، طماطم كرزية، بارميزان، صلصة خل",
+        "en": "Lettuce, salmon, grated carrot, cherry tomato, parmesan, vinaigrette"
+      }
+    },
+    {
+      "id": "dorade-royale",
+      "cat": "plats",
+      "price": 620,
+      "name": {
+        "ar": "دوراد ملكي",
+        "fr": "Dorade Royale",
+        "en": "Royal Sea Bream"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Poisson frais grillé au charbon, légumes sautés plus garniture",
+        "ar": "سمك طازج مشوي على الفحم، خضار سوتيه وطبق جانبي",
+        "en": "Fresh charcoal-grilled fish, sautéed vegetables and a side"
+      }
+    },
+    {
+      "id": "fruits-de-mer-planche",
+      "cat": "plats",
+      "price": 650,
+      "name": {
+        "ar": "فواكه البحر على الصاج",
+        "fr": "Fruits de Mer à la Planche",
+        "en": "Seafood à la Plancha"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Crevettes, calamars, ail, huile d’olive, citron, persil, légumes sautés, plus garniture",
+        "ar": "روبيان، حبار، ثوم، زيت زيتون، ليمون، بقدونس، خضار سوتيه وطبق جانبي",
+        "en": "Prawns, squid, garlic, olive oil, lemon, parsley, sautéed vegetables and a side"
+      }
+    },
+    {
+      "id": "filet-boeuf-poivre-vert",
+      "cat": "plats",
+      "price": 650,
+      "name": {
+        "ar": "فيليه بقري بالفلفل الأخضر",
+        "fr": "Filet de bœuf au poivre vert",
+        "en": "Beef Fillet, Green Peppercorn"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Filet, crème épaisse, poivre vert, haricots verts",
+        "ar": "فيليه، كريمة كثيفة، فلفل أخضر، فاصوليا خضراء",
+        "en": "Fillet, thick cream, green peppercorn, green beans"
+      }
+    },
+    {
+      "id": "emince-boeuf-parmesan",
+      "cat": "plats",
+      "price": 650,
+      "name": {
+        "ar": "شرائح بقري بالبارميزان",
+        "fr": "Émincé de bœuf au parmesan",
+        "en": "Sliced Beef with Parmesan"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Viande, crème épaisse, parmesan",
+        "ar": "لحم، كريمة كثيفة، بارميزان",
+        "en": "Beef, thick cream, parmesan"
+      }
+    },
+    {
+      "id": "cotelettes-boeuf-poivre-vert",
+      "cat": "plats",
+      "price": 620,
+      "name": {
+        "ar": "ريش بقري بالفلفل الأخضر",
+        "fr": "Côtelettes de bœuf au poivre vert",
+        "en": "Beef Cutlets, Green Peppercorn"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Côtelettes, crème épaisse, poivre vert",
+        "ar": "ريش، كريمة كثيفة، فلفل أخضر",
+        "en": "Cutlets, thick cream, green peppercorn"
+      }
+    },
+    {
+      "id": "brochettes-poulet",
+      "cat": "plats",
+      "price": 550,
+      "name": {
+        "ar": "أسياخ دجاج",
+        "fr": "Brochettes de poulet",
+        "en": "Chicken Skewers"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Brochettes de poulet garnies d’houmous, riz oriental, salade d’oignons et poivrons, vinaigrette à la grenadine, pain pita",
+        "ar": "أسياخ دجاج مع حمص، أرز شرقي، سلطة بصل وفلفل بصلصة الرمان، وخبز بيتا",
+        "en": "Chicken skewers with hummus, oriental rice, onion and pepper salad with pomegranate dressing, pita"
+      }
+    },
+    {
+      "id": "adana-kebab",
+      "cat": "plats",
+      "price": 550,
+      "name": {
+        "ar": "كباب أضنة",
+        "fr": "Adana Kebab",
+        "en": "Adana Kebab"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Brochettes de viande hachée, houmous, riz oriental, salade d’oignons et poivrons, vinaigrette à la grenadine, pain pita",
+        "ar": "أسياخ لحم مفروم مع حمص، أرز شرقي، سلطة بصل وفلفل بصلصة الرمان، وخبز بيتا",
+        "en": "Minced-meat skewers with hummus, oriental rice, onion and pepper salad with pomegranate dressing, pita"
+      }
+    },
+    {
+      "id": "crevettes-planche",
+      "cat": "plats",
+      "price": 650,
+      "name": {
+        "ar": "روبيان على الصاج",
+        "fr": "Crevettes à la Planche",
+        "en": "Prawns à la Plancha"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Crevettes, ail, huile d’olive, paprika, citron, légumes sautés plus garniture",
+        "ar": "روبيان، ثوم، زيت زيتون، بابريكا، ليمون، خضار سوتيه وطبق جانبي",
+        "en": "Prawns, garlic, olive oil, paprika, lemon, sautéed vegetables and a side"
+      }
+    },
+    {
+      "id": "filet-poisson",
+      "cat": "plats",
+      "price": 620,
+      "name": {
+        "ar": "فيليه سمك",
+        "fr": "Filet de Poisson",
+        "en": "Fish Fillet"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Filet de poisson de saison grillé à la planche, sauce crémeuse à la moutarde, légumes sautés plus garniture",
+        "ar": "فيليه سمك الموسم مشوي على الصاج، صلصة كريمية بالخردل، خضار سوتيه وطبق جانبي",
+        "en": "Seasonal fish fillet from the plancha, creamy mustard sauce, sautéed vegetables and a side"
+      }
+    },
+    {
+      "id": "brochettes-agneau",
+      "cat": "plats",
+      "price": 580,
+      "name": {
+        "ar": "أسياخ لحم ضأن",
+        "fr": "Brochettes d’agneau",
+        "en": "Lamb Skewers"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Brochettes d’agneau, houmous, riz oriental, salade d’oignons et de poivrons, vinaigrette à la grenade, pain pita",
+        "ar": "أسياخ ضأن مع حمص، أرز شرقي، سلطة بصل وفلفل بصلصة الرمان، وخبز بيتا",
+        "en": "Lamb skewers with hummus, oriental rice, onion and pepper salad with pomegranate dressing, pita"
+      }
+    },
+    {
+      "id": "brochettes-mixtes",
+      "cat": "plats",
+      "price": 580,
+      "name": {
+        "ar": "مشاوي مشكلة",
+        "fr": "Brochettes mixtes",
+        "en": "Mixed Skewers"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "1 brochette d’agneau, 1 de poulet, 1 de kebab, houmous, riz oriental, salade d’oignons et poivrons, vinaigrette à la grenadine, pain pita",
+        "ar": "سيخ ضأن وسيخ دجاج وسيخ كباب مع حمص، أرز شرقي، سلطة بصل وفلفل بصلصة الرمان، وخبز بيتا",
+        "en": "One lamb, one chicken and one kebab skewer with hummus, oriental rice, onion and pepper salad, pita"
+      }
+    },
+    {
+      "id": "burger-nevada",
+      "cat": "burgers",
+      "price": 390,
+      "name": {
+        "ar": "برغر نيفادا",
+        "fr": "Burger Nevada",
+        "en": "Nevada Burger"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "180 g de steak haché, laitue, tomate, onion rings, sauce Hot Smokey",
+        "ar": "180 غ لحم مفروم، خس، طماطم، حلقات بصل، صلصة مدخنة حارة",
+        "en": "180 g beef patty, lettuce, tomato, onion rings, hot smokey sauce"
+      },
+      "signature": true,
+      "spicy": true
+    },
+    {
+      "id": "burger-double",
+      "cat": "burgers",
+      "price": 450,
+      "name": {
+        "ar": "برغر دوبل",
+        "fr": "Burger Double",
+        "en": "Double Burger"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "360 g de steak haché, cheddar, laitue, tomate, oignons, cornichons, sauce maison",
+        "ar": "360 غ لحم مفروم، شيدر، خس، طماطم، بصل، مخلل، صلصة البيت",
+        "en": "360 g beef, cheddar, lettuce, tomato, onion, pickles, house sauce"
+      }
+    },
+    {
+      "id": "chicken-burger",
+      "cat": "burgers",
+      "price": 380,
+      "name": {
+        "ar": "برغر دجاج",
+        "fr": "Chicken Burger",
+        "en": "Chicken Burger"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Blanc de poulet pané, laitue, tomate, oignons, sauce maison",
+        "ar": "صدر دجاج مقرمش، خس، طماطم، بصل، صلصة البيت",
+        "en": "Breaded chicken breast, lettuce, tomato, onion, house sauce"
+      },
+      "spicy": true
+    },
+    {
+      "id": "burger-classic",
+      "cat": "burgers",
+      "price": 380,
+      "name": {
+        "ar": "برغر كلاسيك",
+        "fr": "Burger Classic",
+        "en": "Classic Burger"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "180 g de steak haché, cheddar, laitue, tomate, oignons, cornichons, sauce maison",
+        "ar": "180 غ لحم مفروم، شيدر، خس، طماطم، بصل، مخلل، صلصة البيت",
+        "en": "180 g beef, cheddar, lettuce, tomato, onion, pickles, house sauce"
+      }
+    },
+    {
+      "id": "burger-guacamole",
+      "cat": "burgers",
+      "price": 390,
+      "name": {
+        "ar": "برغر غواكامولي",
+        "fr": "Burger Guacamole",
+        "en": "Guacamole Burger"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "180 g de steak haché, avocat, laitue, tomate, oignons, sauce guacamole",
+        "ar": "180 غ لحم مفروم، أفوكادو، خس، طماطم، بصل، صلصة غواكامولي",
+        "en": "180 g beef, avocado, lettuce, tomato, onion, guacamole"
+      }
+    },
+    {
+      "id": "surf-turf",
+      "cat": "burgers",
+      "price": 480,
+      "name": {
+        "ar": "سيرف أند تيرف",
+        "fr": "Surf n’ Turf",
+        "en": "Surf n’ Turf"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "180 g de steak haché, laitue, tomate, oignons, calamars et crevettes panés, sauce maison",
+        "ar": "180 غ لحم مفروم، خس، طماطم، بصل، حبار وروبيان مقليان، صلصة البيت",
+        "en": "180 g beef, lettuce, tomato, onion, breaded squid and prawns, house sauce"
+      }
+    },
+    {
+      "id": "philly-steak",
+      "cat": "snack",
+      "price": 380,
+      "name": {
+        "ar": "فيلي ستيك",
+        "fr": "Philly Steak",
+        "en": "Philly Steak"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Steak haché, oignons caramélisés, cheddar, aïoli, fromage gouda",
+        "ar": "لحم مفروم، بصل مكرمل، شيدر، أيولي، جبنة غودا",
+        "en": "Minced beef, caramelised onions, cheddar, aioli, gouda"
+      }
+    },
+    {
+      "id": "oriental",
+      "cat": "snack",
+      "price": 380,
+      "name": {
+        "ar": "الشرقي",
+        "fr": "L’Oriental",
+        "en": "The Oriental"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Poulet grillé, houmous, purée de carottes, oignons, menthe, persil, citron, aïoli, tomate, piment",
+        "ar": "دجاج مشوي، حمص، هريس الجزر، بصل، نعناع، بقدونس، ليمون، أيولي، طماطم، فلفل حار",
+        "en": "Grilled chicken, hummus, carrot purée, onion, mint, parsley, lemon, aioli, tomato, chilli"
+      },
+      "signature": true,
+      "spicy": true
+    },
+    {
+      "id": "pizza-margherita",
+      "cat": "pizza",
+      "price": 390,
+      "name": {
+        "ar": "بيتزا مارغريتا",
+        "fr": "Pizza Margherita",
+        "en": "Margherita"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Sauce tomate, fromage, origan",
+        "ar": "صلصة طماطم، جبن، أوريغانو",
+        "en": "Tomato sauce, cheese, oregano"
+      }
+    },
+    {
+      "id": "pizza-tuna",
+      "cat": "pizza",
+      "price": 420,
+      "name": {
+        "ar": "بيتزا التونة",
+        "fr": "Pizza Tuna",
+        "en": "Tuna Pizza"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Sauce tomate, thon, fromage, oignons, origan",
+        "ar": "صلصة طماطم، تونة، جبن، بصل، أوريغانو",
+        "en": "Tomato sauce, tuna, cheese, onion, oregano"
+      }
+    },
+    {
+      "id": "pizza-gianluca",
+      "cat": "pizza",
+      "price": 590,
+      "name": {
+        "ar": "بيتزا جانلوكا",
+        "fr": "Pizza Gianluca",
+        "en": "Gianluca"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Sauce tomate, fromage, crevettes et calamars sautés, tomate cerise, basilic, origan",
+        "ar": "صلصة طماطم، جبن، روبيان وحبار سوتيه، طماطم كرزية، ريحان، أوريغانو",
+        "en": "Tomato sauce, cheese, sautéed prawns and squid, cherry tomato, basil, oregano"
+      },
+      "signature": true
+    },
+    {
+      "id": "pizza-poulet",
+      "cat": "pizza",
+      "price": 420,
+      "name": {
+        "ar": "بيتزا الدجاج",
+        "fr": "Pizza Poulet",
+        "en": "Chicken Pizza"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Sauce tomate, blanc de poulet, fromage, poivron rouge, basilic, olives noires, origan",
+        "ar": "صلصة طماطم، صدر دجاج، جبن، فلفل أحمر، ريحان، زيتون أسود، أوريغانو",
+        "en": "Tomato sauce, chicken, cheese, red pepper, basil, black olives, oregano"
+      }
+    },
+    {
+      "id": "pizza-saumon",
+      "cat": "pizza",
+      "price": 570,
+      "name": {
+        "ar": "بيتزا السلمون",
+        "fr": "Pizza Saumon",
+        "en": "Salmon Pizza"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Sauce tomate, saumon, épinards, fromage, origan",
+        "ar": "صلصة طماطم، سلمون، سبانخ، جبن، أوريغانو",
+        "en": "Tomato sauce, salmon, spinach, cheese, oregano"
+      }
+    },
+    {
+      "id": "salade-fruits",
+      "cat": "desserts",
+      "price": 250,
+      "name": {
+        "ar": "سلطة فواكه",
+        "fr": "Salade de fruits",
+        "en": "Fruit Salad"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "coco-cheesecake",
+      "cat": "desserts",
+      "price": 250,
+      "name": {
+        "ar": "تشيز كيك جوز الهند",
+        "fr": "Coco Cheese Cake",
+        "en": "Coconut Cheesecake"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "chocolate-cream",
+      "cat": "desserts",
+      "price": 180,
+      "name": {
+        "ar": "كريمة الشوكولاتة",
+        "fr": "Chocolate Cream",
+        "en": "Chocolate Cream"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "tiramisu",
+      "cat": "desserts",
+      "price": 250,
+      "name": {
+        "ar": "تيراميسو",
+        "fr": "Tiramisu",
+        "en": "Tiramisu"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "crepe-nutella",
+      "cat": "desserts",
+      "price": 250,
+      "name": {
+        "ar": "كريب نوتيلا",
+        "fr": "Crêpe Nutella",
+        "en": "Nutella Crêpe"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "crepe-caramel",
+      "cat": "desserts",
+      "price": 250,
+      "name": {
+        "ar": "كريب كراميل",
+        "fr": "Crêpe Caramel",
+        "en": "Caramel Crêpe"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "chocolate-cake",
+      "cat": "desserts",
+      "price": 250,
+      "name": {
+        "ar": "كيك الشوكولاتة",
+        "fr": "Chocolate Cake",
+        "en": "Chocolate Cake"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "apple-pie",
+      "cat": "desserts",
+      "price": 250,
+      "name": {
+        "ar": "فطيرة التفاح",
+        "fr": "Apple Pie",
+        "en": "Apple Pie"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "crepe-banoffee",
+      "cat": "desserts",
+      "price": 300,
+      "name": {
+        "ar": "كريب بانوفي",
+        "fr": "Crêpe Banoffee",
+        "en": "Banoffee Crêpe"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "crepe-banane-nutella",
+      "cat": "desserts",
+      "price": 300,
+      "name": {
+        "ar": "كريب موز ونوتيلا",
+        "fr": "Crêpe Banane Nutella",
+        "en": "Banana Nutella Crêpe"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "popcorn-sucre",
+      "cat": "desserts",
+      "price": 50,
+      "name": {
+        "ar": "فشار حلو",
+        "fr": "Popcorn Sucré",
+        "en": "Sweet Popcorn"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "popcorn-sale",
+      "cat": "desserts",
+      "price": 50,
+      "name": {
+        "ar": "فشار مالح",
+        "fr": "Popcorn Salé",
+        "en": "Salted Popcorn"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "flat-white",
+      "cat": "cafes",
+      "price": 150,
+      "name": {
+        "ar": "فلات وايت",
+        "fr": "Flat White",
+        "en": "Flat White"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "double-espresso",
+      "cat": "cafes",
+      "price": 100,
+      "name": {
+        "ar": "إسبريسو مزدوج",
+        "fr": "Double Espresso",
+        "en": "Double Espresso"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "americano",
+      "cat": "cafes",
+      "price": 100,
+      "name": {
+        "ar": "أمريكانو",
+        "fr": "Americano",
+        "en": "Americano"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "latte-macchiato",
+      "cat": "cafes",
+      "price": 150,
+      "name": {
+        "ar": "لاتيه ماكياتو",
+        "fr": "Latte Macchiato",
+        "en": "Latte Macchiato"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "espresso",
+      "cat": "cafes",
+      "price": 80,
+      "name": {
+        "ar": "إسبريسو",
+        "fr": "Espresso",
+        "en": "Espresso"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "cappuccino",
+      "cat": "cafes",
+      "price": 150,
+      "name": {
+        "ar": "كابتشينو",
+        "fr": "Cappuccino",
+        "en": "Cappuccino"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "macchiato",
+      "cat": "cafes",
+      "price": 100,
+      "name": {
+        "ar": "ماكياتو",
+        "fr": "Macchiato",
+        "en": "Macchiato"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "caffe-latte",
+      "cat": "cafes",
+      "price": 100,
+      "name": {
+        "ar": "كافيه لاتيه",
+        "fr": "Caffè Latte",
+        "en": "Caffè Latte"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "hot-chocolate",
+      "cat": "cafes",
+      "price": 150,
+      "name": {
+        "ar": "شوكولاتة ساخنة",
+        "fr": "Hot Chocolate",
+        "en": "Hot Chocolate"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "frappe-vanilla",
+      "cat": "frappuccinos",
+      "price": 280,
+      "name": {
+        "ar": "فانيليا",
+        "fr": "Vanilla",
+        "en": "Vanilla"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "frappe-caramel",
+      "cat": "frappuccinos",
+      "price": 280,
+      "name": {
+        "ar": "كراميل",
+        "fr": "Caramel",
+        "en": "Caramel"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "frappe-cinnamon",
+      "cat": "frappuccinos",
+      "price": 280,
+      "name": {
+        "ar": "قرفة",
+        "fr": "Cinnamon",
+        "en": "Cinnamon"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "frappe-chocolate",
+      "cat": "frappuccinos",
+      "price": 280,
+      "name": {
+        "ar": "شوكولاتة",
+        "fr": "Chocolate",
+        "en": "Chocolate"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "the-bergamote",
+      "cat": "thes",
+      "price": 80,
+      "name": {
+        "ar": "شاي أسود بالبرغموت",
+        "fr": "Thé Noir à la Bergamote",
+        "en": "Bergamot Black Tea"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "the-noir",
+      "cat": "thes",
+      "price": 80,
+      "name": {
+        "ar": "شاي أسود",
+        "fr": "Thé Noir",
+        "en": "Black Tea"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "the-vert-citron-gingembre",
+      "cat": "thes",
+      "price": 80,
+      "name": {
+        "ar": "شاي أخضر بالليمون والزنجبيل",
+        "fr": "Thé Vert Citron-Gingembre",
+        "en": "Lemon Ginger Green Tea"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "the-fruits-rouges",
+      "cat": "thes",
+      "price": 80,
+      "name": {
+        "ar": "شاي أسود بالفواكه الحمراء",
+        "fr": "Thé Noir aux Fruits Rouges",
+        "en": "Red Fruit Black Tea"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "infusion-menthe",
+      "cat": "thes",
+      "price": 80,
+      "name": {
+        "ar": "منقوع النعناع",
+        "fr": "Infusion à la Menthe",
+        "en": "Mint Infusion"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "infusion-hibiscus",
+      "cat": "thes",
+      "price": 80,
+      "name": {
+        "ar": "منقوع الكركديه وثمر الورد",
+        "fr": "Infusion Hibiscus églantier",
+        "en": "Hibiscus & Rosehip"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "shake-strawberry",
+      "cat": "milkshakes",
+      "price": 280,
+      "name": {
+        "ar": "فراولة",
+        "fr": "Strawberry",
+        "en": "Strawberry"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "shake-vanilla",
+      "cat": "milkshakes",
+      "price": 280,
+      "name": {
+        "ar": "فانيليا",
+        "fr": "Vanilla",
+        "en": "Vanilla"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "shake-chocolate",
+      "cat": "milkshakes",
+      "price": 280,
+      "name": {
+        "ar": "شوكولاتة",
+        "fr": "Chocolate",
+        "en": "Chocolate"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "mango-lassi",
+      "cat": "milkshakes",
+      "price": 280,
+      "name": {
+        "ar": "لاسي المانجو",
+        "fr": "Mango Lassi",
+        "en": "Mango Lassi"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "ibiza",
+      "cat": "cocktails",
+      "price": 250,
+      "name": {
+        "ar": "إيبيزا",
+        "fr": "Ibiza",
+        "en": "Ibiza"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Jus de goyave, jus d’orange pressé, gingembre, citron",
+        "ar": "عصير جوافة، برتقال طازج، زنجبيل، ليمون",
+        "en": "Guava juice, fresh orange, ginger, lemon"
+      }
+    },
+    {
+      "id": "lady-roma",
+      "cat": "cocktails",
+      "price": 250,
+      "name": {
+        "ar": "ليدي روما",
+        "fr": "Lady Roma",
+        "en": "Lady Roma"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Fleurs d’hibiscus blanc infusées, romarin frais",
+        "ar": "منقوع زهر الكركديه الأبيض، إكليل الجبل",
+        "en": "Infused white hibiscus, fresh rosemary"
+      }
+    },
+    {
+      "id": "citronnade",
+      "cat": "cocktails",
+      "price": 250,
+      "name": {
+        "ar": "ليموناضة",
+        "fr": "Citronnade",
+        "en": "Citronnade"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Citrons frais pressés",
+        "ar": "ليمون طازج معصور",
+        "en": "Freshly squeezed lemons"
+      }
+    },
+    {
+      "id": "summer-love",
+      "cat": "cocktails",
+      "price": 250,
+      "name": {
+        "ar": "سمر لوف",
+        "fr": "Summer Love",
+        "en": "Summer Love"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Jus de citron, menthe, cardamome",
+        "ar": "عصير ليمون، نعناع، هيل",
+        "en": "Lemon juice, mint, cardamom"
+      }
+    },
+    {
+      "id": "high-c",
+      "cat": "cocktails",
+      "price": 250,
+      "name": {
+        "ar": "هاي سي",
+        "fr": "High C",
+        "en": "High C"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Poudre de baobab, jus d’orange",
+        "ar": "مسحوق الباوباب، عصير برتقال",
+        "en": "Baobab powder, orange juice"
+      }
+    },
+    {
+      "id": "tijuana",
+      "cat": "cocktails",
+      "price": 250,
+      "name": {
+        "ar": "تيخوانا",
+        "fr": "Tijuana",
+        "en": "Tijuana"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Jus d’orange pressé, avocat",
+        "ar": "برتقال طازج، أفوكادو",
+        "en": "Fresh orange juice, avocado"
+      }
+    },
+    {
+      "id": "san-jose",
+      "cat": "cocktails",
+      "price": 250,
+      "name": {
+        "ar": "سان خوسيه",
+        "fr": "San José",
+        "en": "San José"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Jus d’ananas, jus d’orange pressé, gingembre, citron",
+        "ar": "عصير أناناس، برتقال طازج، زنجبيل، ليمون",
+        "en": "Pineapple juice, fresh orange, ginger, lemon"
+      }
+    },
+    {
+      "id": "pomme-celeri",
+      "cat": "cocktails",
+      "price": 250,
+      "name": {
+        "ar": "تفاح وكرفس",
+        "fr": "Pomme Céleri",
+        "en": "Pomme Céleri"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Pomme, céleri, citron",
+        "ar": "تفاح، كرفس، ليمون",
+        "en": "Apple, celery, lemon"
+      }
+    },
+    {
+      "id": "audaghost",
+      "cat": "cocktails",
+      "price": 250,
+      "name": {
+        "ar": "أوداغست",
+        "fr": "Audaghost",
+        "en": "Audaghost"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Poudre de baobab, anis, lait",
+        "ar": "مسحوق الباوباب، يانسون، حليب",
+        "en": "Baobab powder, anise, milk"
+      }
+    },
+    {
+      "id": "sunshine",
+      "cat": "cocktails",
+      "price": 250,
+      "name": {
+        "ar": "صن شاين",
+        "fr": "Sunshine",
+        "en": "Sunshine"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Pomme verte, raisin rouge, citron",
+        "ar": "تفاح أخضر، عنب أحمر، ليمون",
+        "en": "Green apple, red grape, lemon"
+      }
+    },
+    {
+      "id": "holly-oasis",
+      "cat": "cocktails",
+      "price": 250,
+      "name": {
+        "ar": "هولي أويسيس",
+        "fr": "Holly Oasis",
+        "en": "Holly Oasis"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Pomme verte, orange, dattes",
+        "ar": "تفاح أخضر، برتقال، تمر",
+        "en": "Green apple, orange, dates"
+      }
+    },
+    {
+      "id": "mojito-classique",
+      "cat": "cocktails",
+      "price": 250,
+      "name": {
+        "ar": "موهيتو كلاسيكي",
+        "fr": "Mojito classique",
+        "en": "Mojito classique"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Eau gazeuse goût citron, menthe",
+        "ar": "مياه غازية بنكهة الليمون، نعناع",
+        "en": "Lemon sparkling water, mint"
+      }
+    },
+    {
+      "id": "mojito-fruits-rouges",
+      "cat": "cocktails",
+      "price": 250,
+      "name": {
+        "ar": "موهيتو الفواكه الحمراء",
+        "fr": "Mojito fruits rouges",
+        "en": "Mojito fruits rouges"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Eau gazeuse goût citron, fraise, framboise",
+        "ar": "مياه غازية بنكهة الليمون، فراولة، توت",
+        "en": "Lemon sparkling water, strawberry, raspberry"
+      }
+    },
+    {
+      "id": "eau-gazeuse",
+      "cat": "drinks",
+      "price": 80,
+      "name": {
+        "ar": "مياه غازية",
+        "fr": "Eau Gazeuse",
+        "en": "Sparkling Water"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "eau-minerale",
+      "cat": "drinks",
+      "price": 50,
+      "name": {
+        "ar": "مياه معدنية",
+        "fr": "Eau Minérale",
+        "en": "Mineral Water"
+      },
+      "size": [
+        900,
+        1125
+      ]
+    },
+    {
+      "id": "applemint",
+      "cat": "shisha",
+      "price": 350,
+      "name": {
+        "ar": "أبل منت",
+        "fr": "Applemint",
+        "en": "Applemint"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Double pomme et menthe",
+        "ar": "تفاحتان ونعناع",
+        "en": "Double apple and mint"
+      }
+    },
+    {
+      "id": "amore-mio",
+      "cat": "shisha",
+      "price": 400,
+      "name": {
+        "ar": "أموري ميو",
+        "fr": "Amore Mio",
+        "en": "Amore Mio"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Double pomme, menthe, Mi Amor",
+        "ar": "تفاحتان، نعناع، مي أمور",
+        "en": "Double apple, mint, Mi Amor"
+      }
+    },
+    {
+      "id": "fortune",
+      "cat": "shisha",
+      "price": 500,
+      "name": {
+        "ar": "فورتشن",
+        "fr": "Fortune",
+        "en": "Fortune"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Double pomme, menthe, Sheik-money",
+        "ar": "تفاحتان، نعناع، شيخ موني",
+        "en": "Double apple, mint, Sheik-money"
+      }
+    },
+    {
+      "id": "mystical",
+      "cat": "shisha",
+      "price": 550,
+      "name": {
+        "ar": "ميستيكال",
+        "fr": "Mystical",
+        "en": "Mystical"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Ice Bonbon, menthe, Lady, Love 66",
+        "ar": "آيس بونبون، نعناع، ليدي، لوف 66",
+        "en": "Ice Bonbon, mint, Lady, Love 66"
+      }
+    },
+    {
+      "id": "paradise",
+      "cat": "shisha",
+      "price": 600,
+      "name": {
+        "ar": "بارادايس",
+        "fr": "Paradise",
+        "en": "Paradise"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Lady, Love 66, Mi Amor",
+        "ar": "ليدي، لوف 66، مي أمور",
+        "en": "Lady, Love 66, Mi Amor"
+      }
+    },
+    {
+      "id": "allure",
+      "cat": "shisha",
+      "price": 600,
+      "name": {
+        "ar": "ألور",
+        "fr": "Allure",
+        "en": "Allure"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "English, Sheik-money, Mi Amor",
+        "ar": "إنجليش، شيخ موني، مي أمور",
+        "en": "English, Sheik-money, Mi Amor"
+      }
+    },
+    {
+      "id": "crazy-puff",
+      "cat": "shisha",
+      "price": 500,
+      "name": {
+        "ar": "كريزي باف",
+        "fr": "Crazy Puff",
+        "en": "Crazy Puff"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Love 66, No women",
+        "ar": "لوف 66، نو وومن",
+        "en": "Love 66, No women"
+      }
+    },
+    {
+      "id": "summer",
+      "cat": "shisha",
+      "price": 500,
+      "name": {
+        "ar": "سمر",
+        "fr": "Summer",
+        "en": "Summer"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Mi Amor, No women",
+        "ar": "مي أمور، نو وومن",
+        "en": "Mi Amor, No women"
+      }
+    },
+    {
+      "id": "jamaicain",
+      "cat": "shisha",
+      "price": 500,
+      "name": {
+        "ar": "جامايكان",
+        "fr": "Jamaïcain",
+        "en": "Jamaïcain"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "English, No women",
+        "ar": "إنجليش، نو وومن",
+        "en": "English, No women"
+      }
+    },
+    {
+      "id": "cineparc-dawn",
+      "cat": "shisha",
+      "price": 750,
+      "name": {
+        "ar": "فجر سينيبارك",
+        "fr": "Cineparc’s Dawn",
+        "en": "Cineparc’s Dawn"
+      },
+      "size": [
+        900,
+        1125
+      ],
+      "desc": {
+        "fr": "Menthe, English, Lady, Mi Amor",
+        "ar": "نعناع، إنجليش، ليدي، مي أمور",
+        "en": "Mint, English, Lady, Mi Amor"
+      }
+    }
+  ],
+  "extraGroups": [],
+  "extras": [],
+  "offers": []
+}
